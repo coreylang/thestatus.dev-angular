@@ -1,0 +1,3 @@
+.bg-surface-50 { background-color: var(--color-surface-50); }
+.text-foreground { color: var(--color-foreground); }
+.text-muted-foreground { color: var(--color-muted-foreground); }

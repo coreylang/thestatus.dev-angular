@@ -1,0 +1,46 @@
+.bg-tomato { background-color: var(--color-tomato); }
+.bg-mango { background-color: var(--color-mango); }
+.bg-mint { background-color: var(--color-mint); }
+
+.hero {
+  background: linear-gradient(135deg, var(--color-tomato), var(--color-mango), var(--color-mint));
+}
+
+/* Status circles */
+.status-circle {
+  height: 64px;
+  width: 64px;
+  border-radius: 50%;
+  background-color: rgba(255,255,255,0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.25rem;
+  border: 3px solid white;
+  opacity: 0.6;
+}
+
+/* Sequential animation */
+@keyframes step {
+  0%   { transform: scale(0.8); opacity: 0.4; background-color: rgba(255,255,255,0.2); }
+  50%  { transform: scale(1.1); opacity: 1;   background-color: rgb(90, 33, 11); color: var(--color-tomato); }
+  100% { transform: scale(1);   opacity: 0.8; background-color: rgba(255,255,255,0.2); }
+}
+
+.animate-step {
+  animation: step 1.2s ease-in-out forwards;
+}
+
+/* Fade-up for headline */
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-up {
+  animation: fade-up 0.8s cubic-bezier(.2,.65,.25,1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-step, .animate-fade-up { animation: none !important; }
+}

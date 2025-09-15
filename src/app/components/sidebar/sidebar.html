@@ -1,0 +1,67 @@
+<!-- Overlay -->
+<div
+  *ngIf="open"
+  id="sidebar-overlay"
+  (click)="onOverlayClick($event)"
+  class="fixed inset-0 z-50 bg-black/40 backdrop-blur-[2px] transition-opacity duration-200"
+  aria-hidden="true">
+</div>
+
+<!-- Drawer -->
+<aside
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="sidebar-title"
+  class="fixed inset-y-0 right-0 z-50 w-80 max-w-[88vw] bg-latte-light shadow-xl
+         transform transition-transform duration-300 will-change-transform
+         data-[motion=reduce]:transition-none"
+  [ngClass]="open ? 'translate-x-0' : 'translate-x-full'">
+
+  <div class="h-full flex flex-col">
+    <div class="flex items-center justify-between px-4 py-3">
+      <!-- <h2 id="sidebar-title" class="text-base font-semibold text-neutral-900">Menu</h2> -->
+      <div></div>
+      <button
+        type="button"
+        (click)="close.emit()"
+        aria-label="Close menu"
+        class="inline-flex h-12 w-12 items-center justify-center text-mint-dark focus-visible:ring-2 focus-visible:ring-neutral-500/40 cursor-pointer">
+        <svg viewBox="0 0 24 24" class="h-12 w-12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M6 6l12 12M18 6l-12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <nav class="p-4 space-y-1">
+      @if (!currentUrl.includes('login') && !currentUrl.includes('signup')) {
+        <button class="w-full text-left px-3 py-2 text-2xl font-medium text-coffee-darker hover:text-tomato cursor-pointer"
+                (click)="onNavigate('#hero')">
+          Home
+        </button>
+      } @else {
+        <button class="w-full text-left px-3 py-2 text-2xl font-medium text-coffee-darker hover:text-tomato cursor-pointer"
+                (click)="onNavigate('/')">
+          Home
+        </button>
+      }
+      @if (!currentUrl.includes('login') && !currentUrl.includes('signup')) {
+        <button class="w-full text-left px-3 py-2 text-2xl font-medium text-coffee-darker hover:text-tomato cursor-pointer"
+                (click)="onNavigate('#how-it-works')">
+          How It Works
+        </button>
+        <button class="w-full text-left px-3 py-2 text-2xl font-medium text-coffee-darker hover:text-tomato cursor-pointer"
+                (click)="onNavigate('#status-display')">
+          Status Display
+        </button>
+      }
+      <button class="w-full text-left px-3 py-2 text-2xl font-medium text-coffee-darker hover:text-tomato cursor-pointer"
+              (click)="onNavigate('/login')">
+        Login
+      </button>
+      <button class="w-full text-left px-3 py-2 text-2xl font-medium text-coffee-darker hover:text-tomato cursor-pointer"
+              (click)="onNavigate('/signup')">
+        Sign Up
+      </button>
+    </nav>
+  </div>
+</aside>

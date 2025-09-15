@@ -1,0 +1,27 @@
+<footer class="bg-coffee-darker text-white py-8">
+  <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center px-4 space-y-6 md:space-y-0">
+    <div class="flex-shrink-0">
+      <img src="footer-logo.png" alt="The Status" width="150"/>
+    </div>
+    <nav class="flex flex-wrap justify-center gap-6 text-sm font-medium">
+      @if (!currentUrl.includes('login') && !currentUrl.includes('signup')) {
+        <a href="/" class="hover:underline" (click)="onNavigate('#hero')">Home</a>
+      } @else {
+        <a href="/" class="hover:underline" (click)="onNavigate('/#')">Home</a>
+      }
+      @if (!currentUrl.includes('login') && !currentUrl.includes('signup')) {
+        <a href="#how-it-works" class="hover:underline" (click)="onNavigate('#how-it-works')">How It Works</a>
+        <a href="#status-display" class="hover:underline" (click)="onNavigate('#status-display')">Status Display</a>
+      }
+      <a href="/login" class="hover:underline" (click)="onNavigate('/login')">Login</a>
+      <a href="/signup" class="hover:underline" (click)="onNavigate('/signup')">Signup</a>
+    </nav>
+    <div class="text-xs text-neutral-300 text-center md:text-right">
+      <p>&copy; {{ currentYear }} The Status. All rights reserved.</p>
+      <div class="mt-1 space-x-3">
+        <a href="#" class="hover:underline">Privacy Policy</a>
+        <a href="#" class="hover:underline">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>

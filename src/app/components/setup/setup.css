@@ -1,0 +1,19 @@
+@layer theme, base, components, utilities;
+
+@layer theme {
+  @theme {
+    --color-background: #fafafa;
+    --color-surface-50: #ffffff;
+    --color-foreground: #1a1a1a;
+    --color-muted-foreground: #6b7280;
+  }
+}
+
+.bg-background { background-color: var(--color-background); }
+.bg-surface-50 { background-color: var(--color-surface-50); }
+.text-foreground { color: var(--color-foreground); }
+.text-muted-foreground { color: var(--color-muted-foreground); }
+
+pre {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}

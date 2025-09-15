@@ -1,0 +1,18 @@
+<section class="setup-section relative w-full bg-background py-16 text-center text-foreground">
+  <div class="mx-auto max-w-6xl px-6">
+    <h2 class="text-3xl font-bold tracking-tight sm:text-4xl">Setup</h2>
+    <p class="mt-4 text-lg text-muted-foreground">
+      Connect your restaurant system to The Status API in just a few steps.
+    </p>
+
+    <div class="mt-12 space-y-12 text-left">
+      <div *ngFor="let step of steps" class="rounded-lg bg-surface-50 p-6 shadow-md">
+        <h3 class="text-xl font-semibold">{{ step.title }}</h3>
+        <p class="mt-2 text-base text-muted-foreground">{{ step.description }}</p>
+        <pre *ngIf="step.code" class="mt-4 overflow-x-auto rounded bg-black/90 p-4 text-sm text-green-200">
+{{ step.code }}
+        </pre>
+      </div>
+    </div>
+  </div>
+</section>

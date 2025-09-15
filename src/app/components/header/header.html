@@ -1,0 +1,23 @@
+<header id="top" class="sticky top-0 z-40 backdrop-blur bg-latte-light">
+  <div class="mx-auto max-w-6xl px-4 py-3 flex items-center justify-between">
+    <a routerLink="/" class="flex items-center gap-3">
+      <img
+        src="header-logo-brown.png"
+        alt="The Status"
+        class="select-none"
+        draggable="false"
+        width="150"
+      />
+    </a>
+    <button
+      type="button"
+      (click)="onMenuClick()"
+      aria-label="Open menu"
+      class="inline-flex items-center justify-center h-12 w-12 text-mint-dark focus-visible:ring-2 focus-visible:ring-neutral-500/40 transition cursor-pointer"
+    >
+      <svg viewBox="0 0 24 24" class="h-12 w-12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <path d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </button>
+  </div>
+</header>

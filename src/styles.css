@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand colors */
+  --color-coffee: #6b4f4f;
+  --color-coffee-dark: #3c2d2d;
+  --color-coffee-darker: #552b1e;
+  --color-coffee-light: #a07c7c;
+  --color-coffee-700: #4b3621;
+  --color-coffee-900: #2c1e12;
+
+  --color-latte: #d9b382;
+  --color-latte-light: #fdf4e1;
+  --color-latte-dark: #b8925f;
+
+  --color-mint: #a3c9a8;
+  --color-mint-dark: #8bc5a5;
+  --color-mint-light: #d2e6d5;
+  --color-mint-500: #34d399;
+  --color-mint-400: #6ee7b7;
+
+  --color-tomato: #e63946;
+
+  --color-mango: #f4a261;
+
+  --color-surface-50: #fafafa;
+  --color-foreground: #1a1a1a;
+  --color-muted-foreground: #6b7280;
+
+  /* Fonts */
+  --font-heading: Merriweather, serif;
+  --font-body: Inter, sans-serif;
+}
+
+
+/* Tailwind layers */
+@tailwind utilities;
+
+body {
+    @apply bg-latte-light;
+}
+
+.bg-mint-500 { background-color: var(--color-mint-500); }
+.bg-mint-400 { background-color: var(--color-mint-400); }
+
+.bg-coffee-700 { background-color: var(--color-coffee-700); }
+.bg-coffee-900 { background-color: var(--color-coffee-900); }
+
+.bg-surface-50 { background-color: var(--color-surface-50); }
+
+.text-foreground { color: var(--color-foreground); }
+.text-muted-foreground { color: var(--color-muted-foreground); }
+.text-coffee-900 { color: var(--color-coffee-900); }

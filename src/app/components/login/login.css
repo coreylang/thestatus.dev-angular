@@ -1,0 +1,14 @@
+@layer theme {
+  @theme {
+    --color-mint-500: #34d399;
+    --color-mint-400: #6ee7b7;
+    --color-coffee-700: #4b3621;
+    --color-coffee-900: #2c1e12;
+  }
+}
+
+.bg-mint-500 { background-color: var(--color-mint-500); }
+.bg-mint-400 { background-color: var(--color-mint-400); }
+.bg-coffee-700 { background-color: var(--color-coffee-700); }
+.bg-coffee-900 { background-color: var(--color-coffee-900); }
+.text-coffee-900 { color: var(--color-coffee-900); }
