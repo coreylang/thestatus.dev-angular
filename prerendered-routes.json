@@ -1,0 +1,7 @@
+{
+  "routes": {
+    "/thestatus.dev-angular": {},
+    "/thestatus.dev-angular/login": {},
+    "/thestatus.dev-angular/signup": {}
+  }
+}
